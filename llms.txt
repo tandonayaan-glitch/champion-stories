@@ -1,0 +1,25 @@
+# Champion Stories
+
+> Champion Stories is a film series and platform by filmmaker and photographer Avantika Meattle that tells the journeys of India's national athletes, the sportspeople who represent the country at the Olympics and World Championships. The films show their struggles, sacrifices and achievements in a raw, rustic, cinematic style, shot in low light in real gyms, villages and hometowns.
+
+The project began with boxing, with access from the Boxing Federation of India, and aims to make athletes from every sport known and admired as role models for India's younger generation.
+
+## Site
+
+- [Champion Stories home page](https://thechampionstories.com/): the mission, the film series, the founder's history, the Ukraine exhibition, a photo gallery and a form to nominate an athlete.
+- [Why this exists](https://thechampionstories.com/#why): why India's national athletes need to be seen and known.
+- [The films](https://thechampionstories.com/#films): season one, boxing.
+- [The look](https://thechampionstories.com/#craft): the visual approach of the films.
+- [The filmmaker](https://thechampionstories.com/#founder): Avantika Meattle's background and history.
+- [Photography](https://thechampionstories.com/#gallery): selected photographs by Avantika Meattle.
+- [Nominate a champion](https://thechampionstories.com/#nominate): suggest an athlete, coach or federation to feature.
+
+## Founder
+
+Avantika Meattle is a photographer and filmmaker with over a decade of experience in cinema, including work on Asoka, Umrao Jaan, Dostana and Saawariya, trained under Santosh Sivan. Based in New Delhi, she has built a 15-year career in photography and travel work, including the solo exhibition "Ukraine: Untold Glimpses" at the India Habitat Centre, New Delhi (29-31 March 2022). Champion Stories has received a special mention at the Caravan International Film Festival.
+
+## Elsewhere
+
+- [Instagram](https://www.instagram.com/thechampionstories/)
+- [YouTube](https://www.youtube.com/@TheChampionStories-j5t)
+- [Press: Homegrown](https://homegrown.co.in/homegrown-voices/champion-stories-by-filmmaker-avantika-meattle-spotlights-indias-women-boxers)
