@@ -14,7 +14,7 @@ Everything you are likely to change lives in **`config.js`**:
 
 | What | Where |
 | --- | --- |
-| Instagram handle and URL | `instagram` |
+| Instagram, YouTube and founder links | `instagram`, `youtube`, `founderInstagram` |
 | Email that receives nominations | `contactEmail` |
 | The films (title, athlete, link, embedded player) | `films` |
 | Sports offered in the nomination form | `sports` |

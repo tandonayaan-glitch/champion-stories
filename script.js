@@ -16,9 +16,15 @@
 
   /* ---------- Links from config ---------- */
   var ig = SITE.instagram || {};
+  var yt = SITE.youtube || {};
+  var fi = SITE.founderInstagram || {};
   ["igHero", "igFoot"].forEach(function (id) {
     var a = doc.getElementById(id);
     if (a && ig.url) a.href = ig.url;
+  });
+  [["ytFilms", yt.url], ["ytFoot", yt.url], ["founderFoot", fi.url]].forEach(function (p) {
+    var a = doc.getElementById(p[0]);
+    if (a && p[1]) a.href = p[1];
   });
   var igHero = doc.getElementById("igHero");
   if (igHero && ig.handle) igHero.textContent = "Follow @" + ig.handle;
@@ -85,7 +91,8 @@
   var films = SITE.films || [];
   films.forEach(function (f, i) {
     var li = el("li", "film");
-    var playable = f.embed || f.url || ig.url;
+    var playable = f.embed || f.url || yt.url || ig.url;
+    var where = f.url && f.url.indexOf("instagram") !== -1 ? "Instagram" : "YouTube";
     var b = el(f.embed ? "button" : "a", "film-btn");
     if (f.embed) { b.type = "button"; b.dataset.embed = f.embed; }
     else { b.href = playable; b.target = "_blank"; b.rel = "noopener"; }
@@ -95,10 +102,10 @@
     var no = el("span", "film-no", String(i + 1).padStart(2, "0"));
     var meta = el("span", "film-meta");
     meta.appendChild(el("span", "film-title" + (f.title ? "" : " empty"), f.title || "Film " + String(i + 1).padStart(2, "0")));
-    meta.appendChild(el("span", "film-who", f.athlete || (f.title ? "" : "Title announced soon")));
+    meta.appendChild(el("span", "film-who", f.athlete || (f.title ? "" : "Part of the series")));
     var play = el("span", "film-play");
     play.appendChild(el("i"));
-    play.appendChild(doc.createTextNode(f.embed ? "Play film" : "Watch on Instagram"));
+    play.appendChild(doc.createTextNode(f.embed ? "Play film" : "Watch on " + where));
     meta.appendChild(play);
     b.appendChild(top); b.appendChild(no); b.appendChild(meta);
     li.appendChild(b);

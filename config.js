@@ -6,18 +6,29 @@ window.SITE = {
   // Where the "Nominate a champion" form sends its email.
   contactEmail: "avantikam09@gmail.com",
 
-  // Instagram. When the Champion Stories page has its own handle, put it in
-  // `handle` and `url` below. Until then this points at Avantika's page.
+  // The project's own pages.
   instagram: {
+    handle: "thechampionstories",
+    url: "https://www.instagram.com/thechampionstories/"
+  },
+  youtube: {
+    url: "https://www.youtube.com/@TheChampionStories-j5t"
+  },
+  // Avantika's personal page (shown in the footer).
+  founderInstagram: {
     handle: "meattleavantika",
     url: "https://www.instagram.com/meattleavantika/"
   },
 
-  // The films. Fill in `title`, `athlete` and `url` (Instagram reel, YouTube,
-  // anywhere the film lives). Add `embed` (an embeddable player URL, e.g.
+  // The films (press coverage in Dec 2025 counted eight). For each one fill in
+  // `title`, `athlete` and `url` (the film's own YouTube or Instagram link).
+  // With no `url` the card links to the YouTube channel. Add `embed` (e.g.
   // "https://www.youtube.com/embed/VIDEO_ID") to play it on the site itself.
   // Add or remove entries freely; the reel adapts.
   films: [
+    { title: "The Rise of Parveen Hooda", athlete: "Parveen Hooda", sport: "Boxing", url: "", embed: "" },
+    { title: "", athlete: "", sport: "Boxing", url: "", embed: "" },
+    { title: "", athlete: "", sport: "Boxing", url: "", embed: "" },
     { title: "", athlete: "", sport: "Boxing", url: "", embed: "" },
     { title: "", athlete: "", sport: "Boxing", url: "", embed: "" },
     { title: "", athlete: "", sport: "Boxing", url: "", embed: "" },
