@@ -147,6 +147,25 @@
     }
   }
 
+  /* ---------- Cinema (film posters and stills) ---------- */
+  var cinemaGrid = byId("cinemaGrid");
+  if (cinemaGrid) {
+    (SITE.cinema || []).forEach(function (g) {
+      var b = el("button", "shot");
+      b.type = "button";
+      b.dataset.lightbox = "cinema";
+      b.dataset.src = "assets/cinema/" + g.file + ".webp";
+      b.dataset.alt = g.alt;
+      b.setAttribute("aria-label", "Open image: " + g.alt);
+      var img = new Image();
+      img.src = b.dataset.src;
+      img.alt = g.alt; img.width = g.w; img.height = g.h;
+      img.loading = "lazy"; img.decoding = "async"; img.draggable = false;
+      b.appendChild(img);
+      cinemaGrid.appendChild(b);
+    });
+  }
+
   /* ---------- Lightbox ---------- */
   var lb = byId("lightbox");
   if (lb) {

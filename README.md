@@ -17,6 +17,7 @@ Most changes happen in **`config.js`**:
 | --- | --- |
 | Films | `films`. `id` is the YouTube video ID; save its thumbnail as `assets/films/<id>.webp` (960x540) |
 | Photographs | `gallery` (needs `NAME.webp` and `NAME-t.webp` in `assets/img/`) |
+| Cinema posters and stills | `cinema` (files in `assets/cinema/`; producers' images, not watermarked) |
 | Instagram, YouTube, contact email | `instagram`, `youtube`, `contactEmail` |
 | Sports in the nomination form | `sports` |
 

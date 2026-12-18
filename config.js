@@ -36,6 +36,29 @@ window.SITE = {
     { id: "pyX8eEaiRuA", title: "3,600 km in 8 days", athlete: "", mins: 10 }
   ],
 
+  // Film posters and stills for the Cinema section. Files live in assets/cinema/
+  // (NAME.webp). These are the producers' images, shown to credit film work;
+  // they are not watermarked and are not Avantika's photographs.
+  cinema: [
+    { file: "umrao-jaan-poster-1", w: 460, h: 666, alt: "Umrao Jaan film poster" },
+    { file: "umrao-jaan-poster-2", w: 263, h: 381, alt: "Umrao Jaan film poster, close-up in gold jewellery" },
+    { file: "umrao-jaan-poster-3", w: 365, h: 547, alt: "Umrao Jaan film poster, hands framing the face" },
+    { file: "still-gold", w: 444, h: 450, alt: "Film still: close-up of a woman in gold bridal jewellery" },
+    { file: "still-blue", w: 400, h: 406, alt: "Film still: a woman in blue seated before musicians" },
+    { file: "still-veil", w: 470, h: 319, alt: "Film still: a woman in a white veil, looking down" },
+    { file: "dostana-poster", w: 500, h: 469, alt: "Dostana film poster" },
+    { file: "still-trolley", w: 458, h: 276, alt: "Film still: three friends on a shopping street" },
+    { file: "still-couple-sunglasses", w: 525, h: 380, alt: "Film still: a couple, close together" },
+    { file: "still-carry", w: 588, h: 441, alt: "Film still: a man carrying a woman in a red outfit" },
+    { file: "still-collage", w: 588, h: 330, alt: "Film stills collage" },
+    { file: "heyy-babyy-poster", w: 387, h: 516, alt: "Heyy Babyy film poster" },
+    { file: "still-baby", w: 336, h: 595, alt: "Film stills: men playing with a baby" },
+    { file: "still-bench", w: 588, h: 330, alt: "Film still: a couple sitting on a bench at night" },
+    { file: "kismat-konnection-poster", w: 365, h: 547, alt: "Kismat Konnection film poster" },
+    { file: "still-smile", w: 588, h: 330, alt: "Film still: a woman smiling, looking down" },
+    { file: "still-street", w: 588, h: 393, alt: "Film still: a woman and a girl in a lane" }
+  ],
+
   // Sports offered in the "Nominate a champion" form.
   sports: [
     "Hockey", "Football", "Boxing", "Wrestling", "Athletics", "Archery",
