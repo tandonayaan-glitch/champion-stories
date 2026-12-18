@@ -28,7 +28,7 @@ Text sections (mission, founder bio, history timeline) are in `index.html`.
 
 Gallery images live in `assets/img/` as `name.webp` (full size, up to 1800px) and `name-t.webp` (640px thumbnail). To add one, drop both files in, then add a line to `gallery` in `config.js`.
 
-## Deploy
+## Deploy (GitHub Pages + custom domain)
 
 It is a static site, so GitHub Pages works as is: repository **Settings > Pages > Deploy from branch > `main` / root**.
 
