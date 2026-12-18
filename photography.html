@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Photography | The Champion Stories</title>
+  <meta name="description" content="Photography by Avantika Meattle, founder of The Champion Stories: film stills, portraits, weddings and family moments.">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta name="robots" content="index, follow, noimageindex">
+  <link rel="canonical" href="https://thechampionstories.com/photography.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Champion Stories">
+  <meta property="og:title" content="Photography | The Champion Stories">
+  <meta property="og:description" content="Photography by Avantika Meattle, founder of The Champion Stories: film stills, portraits, weddings and family moments.">
+  <meta property="og:url" content="https://thechampionstories.com/photography.html">
+  <meta property="og:image" content="https://thechampionstories.com/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="inner">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="header" data-solid>
+    <a class="brand" href="index.html" aria-label="The Champion Stories, home">The Champion Stories</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">
+      <span class="visually-hidden">Menu</span><span class="bars" aria-hidden="true"></span>
+    </button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html#films">Films</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#founder">Avantika Meattle</a>
+      <a href="photography.html" aria-current="page">Photography</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="page">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Photography</h1>
+        <p class="hero-sub">Film stills, portraits, weddings and family days by Avantika Meattle, from fifteen years behind the camera.</p>
+      </div>
+    </section>
+    <section class="photos photos-page" id="gallery">
+      <div class="wrap">
+        <div class="filters" id="galleryFilters" role="group" aria-label="Filter photographs"></div>
+        <div class="masonry" id="masonry"></div>
+        <p class="rights">All photographs &copy; Avantika Meattle. Please do not copy, download or reuse them without written permission.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div>
+        <p class="foot-brand">The Champion Stories</p>
+        <p class="foot-sub">Documentary films on India&rsquo;s national athletes, by Avantika Meattle.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a id="igFoot" href="#" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a id="ytFoot" href="#" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="photography.html">Photography</a></li>
+        <li><a id="mailFoot" href="#">Email</a></li>
+      </ul>
+      <p class="copy">&copy; <span id="year"></span> The Champion Stories. All photographs &copy; Avantika Meattle.</p>
+    </div>
+  </footer>
+  <dialog id="lightbox" class="lightbox" aria-label="Photograph viewer">
+    <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lb-nav" id="lbPrev" aria-label="Previous photo">&larr;</button>
+    <figure>
+      <img id="lbImg" alt="" draggable="false">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lb-nav" id="lbNext" aria-label="Next photo">&rarr;</button>
+  </dialog>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

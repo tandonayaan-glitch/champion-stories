@@ -1,40 +1,35 @@
-# Champion Stories
+# The Champion Stories
 
-Website for **Champion Stories**, a film series by filmmaker and photographer Avantika Meattle on India's national athletes (Olympics and World Championships). Built as a link-in-bio destination for the Instagram page: fast, mobile-first, no build step, no dependencies.
+Website for **The Champion Stories**, a documentary series by Avantika Meattle on India's national athletes. Static HTML, CSS and JS: no build step, no dependencies. Live at https://thechampionstories.com (GitHub Pages).
+
+## Pages
+
+- `index.html`: home (films, about, founder, photography teaser, nomination form)
+- `photography.html`: all photographs, filterable, with lightbox
+
+Both pages are generated from one template so they stay in sync. The generator is not part of the site; to change the text of a page, edit the HTML directly.
+
+## Update the content
+
+Most changes happen in **`config.js`**:
+
+| What | Where |
+| --- | --- |
+| Films | `films`. `id` is the YouTube video ID; save its thumbnail as `assets/films/<id>.webp` (960x540) |
+| Photographs | `gallery` (needs `NAME.webp` and `NAME-t.webp` in `assets/img/`) |
+| Instagram, YouTube, contact email | `instagram`, `youtube`, `contactEmail` |
+| Sports in the nomination form | `sports` |
+
+### Adding photographs
+
+Photographs are **watermarked into the image files** ("Avantika Meattle", bottom right), at up to 1600px (full) and 600px (thumbnail). Never commit the unwatermarked originals to this repository. The site also blocks right-click save, dragging, long-press save and printing of photos; these are deterrents, not a guarantee (screenshots can't be stopped).
+
+## Domain
+
+`CNAME` holds `thechampionstories.com`. DNS: four `A` records on `@` pointing at GitHub Pages (`185.199.108.153`, `.109.153`, `.110.153`, `.111.153`) and a `CNAME` for `www` pointing at `tandonayaan-glitch.github.io`.
 
 ## Run locally
 
 ```bash
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
-
-## Update the content
-
-Everything you are likely to change lives in **`config.js`**:
-
-| What | Where |
-| --- | --- |
-| Instagram, YouTube and founder links | `instagram`, `youtube`, `founderInstagram` |
-| Email that receives nominations | `contactEmail` |
-| The films (title, athlete, link, embedded player) | `films` |
-| Sports offered in the nomination form | `sports` |
-| Photo gallery (file, category, alt text) | `gallery` |
-
-Add a film by filling in `title`, `athlete` and `url`. Add an `embed` URL (for example `https://www.youtube.com/embed/VIDEO_ID`) to play it on the site instead of opening Instagram.
-
-Text sections (mission, founder bio, history timeline) are in `index.html`.
-
-## Photos
-
-Gallery images live in `assets/img/` as `name.webp` (full size, up to 1800px) and `name-t.webp` (640px thumbnail). To add one, drop both files in, then add a line to `gallery` in `config.js`.
-
-## Deploy (GitHub Pages + custom domain)
-
-It is a static site, so GitHub Pages works as is: repository **Settings > Pages > Deploy from branch > `main` / root**.
-
-## Files
-
-- `index.html`: page structure and copy
-- `styles.css`: design (fonts are self-hosted from `assets/fonts/`)
-- `script.js`: interactions (menu, reel, light lamp, gallery filter, lightbox, form)
-- `config.js`: editable data
