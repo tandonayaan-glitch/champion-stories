@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Champion Stories</title>
+  <meta name="description" content="Real stories from the champions who inspire us.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#stories">Skip to stories</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Champion Stories home">
+      <span class="brand-mark" aria-hidden="true">&#9733;</span> Champion Stories
+    </a>
+    <nav aria-label="Main">
+      <a href="#stories">Stories</a>
+      <a href="#about">About</a>
+      <a href="#share">Share yours</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Real people. Real journeys.</p>
+      <h1>Stories from the champions who inspire us</h1>
+      <p class="lead">Read how ordinary people did extraordinary things, and find the push to start your own.</p>
+      <a class="btn" href="#stories">Read the stories</a>
+    </section>
+
+    <section id="stories" class="stories" aria-labelledby="stories-h">
+      <h2 id="stories-h">Stories</h2>
+      <div class="controls">
+        <label class="visually-hidden" for="search">Search stories</label>
+        <input id="search" type="search" placeholder="Search stories or names">
+        <div id="filters" class="filters" role="group" aria-label="Filter by theme"></div>
+      </div>
+      <div id="grid" class="grid" aria-live="polite"></div>
+      <p id="empty" class="empty" hidden>No stories match your search.</p>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <p>Champion Stories collects the journeys behind the wins: the setbacks, the teams and the small decisions that add up. Edit this section to tell visitors who you are and why you're telling these stories.</p>
+    </section>
+
+    <section id="share" class="share" aria-labelledby="share-h">
+      <h2 id="share-h">Share your story</h2>
+      <p>Know a champion whose story should be told? Tell us about them.</p>
+      <a class="btn" href="mailto:hello@example.com?subject=Champion%20story">Send a story</a>
+      <p class="hint">Replace <code>hello@example.com</code> in <code>index.html</code> with your real contact address.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Champion Stories</p>
+  </footer>
+
+  <dialog id="reader" aria-labelledby="reader-title">
+    <article>
+      <button class="close" id="close" aria-label="Close story">&times;</button>
+      <p class="tag" id="reader-tag"></p>
+      <h2 id="reader-title"></h2>
+      <p class="byline" id="reader-byline"></p>
+      <div id="reader-body"></div>
+    </article>
+  </dialog>
+
+  <script src="stories.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
